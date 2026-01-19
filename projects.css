@@ -1,0 +1,346 @@
+body {
+    margin: 0;
+    background: #121212; /* koyu arka plan */
+    font-family: "Segoe UI", sans-serif;
+    color: #eaeaea;
+    height: 100vh;
+    overflow: hidden;
+}
+
+/* PENCERE */
+.folder-window {
+    position: absolute;
+    top: 50px;
+    left: 50px;
+    width: 600px;
+    height: 400px;
+    background: #1f2224;
+    border: 1px solid #3a3f41;
+    box-shadow: 0 15px 30px rgba(0,0,0,0.7);
+    overflow: hidden;
+}
+
+/* ÜST BAR */
+.folder-bar {
+    height: 36px;
+    background: linear-gradient(#2b2b2b, #1f1f1f);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 10px;
+    cursor: grab;
+}
+
+.folder-bar:active {
+    cursor: grabbing;
+}
+
+.folder-header {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.folder-icon {
+    width: 20px;
+    height: 20px;
+}
+
+.folder-title {
+    font-size: 14px;
+    opacity: 0.9;
+}
+
+.close-btn {
+    color: #aaa;
+    text-decoration: none;
+    font-size: 16px;
+}
+
+/* CONTENT */
+.folder-content {
+    padding: 15px;
+    height: calc(100% - 36px);
+    overflow: auto;
+}
+
+.folder-content img {
+    max-width: 100%;
+    margin-bottom: 10px;
+    border-radius: 4px;
+}
+
+/* RESIZE KÖŞESİ */
+.resizer {
+    width: 12px;
+    height: 12px;
+    background: transparent;
+    position: absolute;
+    right: 0;
+    bottom: 0;
+    cursor: se-resize;
+}
+* {
+    box-sizing: border-box;
+    font-family: "Segoe UI", sans-serif;
+}
+
+body {
+    margin: 0;
+    background: black;
+    color: #eaeaea;
+    height: 100vh;
+}
+
+/* ===== MASAÜSTÜ ===== */
+
+.desktop {
+    padding: 20px;
+    display: grid;
+    grid-template-columns: repeat(auto-fill, 90px);
+    gap: 20px;
+}
+
+.desktop-icon {
+    width: 90px;
+    text-align: center;
+    text-decoration: none;
+    color: #eaeaea;
+    padding: 6px 4px;
+}
+
+.desktop-icon img {
+    width: 40px;
+    height: 40px;
+    margin-bottom: 6px;
+}
+
+.desktop-icon span {
+    font-size: 12px;
+}
+
+.desktop-icon:hover {
+    background: rgba(255,255,255,0.12);
+    border-radius: 2px;
+}
+
+/* ===== TASKBAR ===== */
+
+
+
+/* Windows Start hissi */
+.start-btn {
+    width: 45px;
+    height: 45px;
+    background: linear-gradient(#2b2b2b, #141414);
+    border: 1px solid #404040;
+    box-shadow: inset 0 0 0 1px #333;
+    border-radius: 4px;
+    margin-right: 10px;
+}
+
+/* Alt ikonlar */
+.task-icons {
+    display: flex;
+    gap: 8px;
+}
+
+/* Windows 7–8 tarzı uygulama ikonu */
+.task-app {
+    width: 32px;
+    height: 32px;
+    background: linear-gradient(#2b2b2b, #141414);
+    border: 1px solid #3a3a3a;
+    box-shadow: inset 0 0 0 1px #333;
+    border-radius: 3px;
+}
+
+/* Saat */
+.clock {
+    margin-left: auto;
+    font-size: 12px;
+    opacity: 0.7;
+}
+.toolbar {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    height: 44px;
+    width: 100%;
+    background: #414141;
+    border-top: 1px solid #333;
+    display: flex;
+    align-items: center;
+    padding: 0 10px;
+}
+
+/* ikonların duruşu */
+.toolbar-left,
+.toolbar-center,
+.toolbar-right {
+    display: flex;
+    align-items: center;
+}
+
+.toolbar-center {
+    margin-left: 10px;
+    gap: 6px;
+}
+
+.toolbar-right {
+    margin-left: auto;
+    font-size: 12px;
+    opacity: 0.7;
+}
+
+/* PNG ikon stili */
+.tool-img {
+    width: 28px;
+    height: 28px;
+    padding: 4px;
+    background: linear-gradient(#2b2b2b, #141414);
+    border: 1px solid #000;
+    box-shadow: inset 0 0 0 1px #333;
+    border-radius: 4px;
+    pointer-events: none; /* İŞLEVSİZ */
+}
+/* SİYAH ARKA PLAN */
+.profile-page {
+    background: #000;
+    height: 300vh;
+    overflow: hidden;
+    font-family: Arial, sans-serif;
+    color: #eaeaea;
+}
+
+/* TARAYICI ÇERÇEVESİ */
+.browser-window {
+    width: 520px;
+    background: #111;
+    border: 1px solid #333;
+    position: absolute;
+    top: 80px;
+    left: 80px;
+    box-shadow: 0 20px 40px rgba(0,0,0,0.6);
+}
+
+/* ÜST BAR */
+.browser-bar {
+    height: 36px;
+    background: linear-gradient(#2b2b2b, #1a1a1a);
+    display: flex;
+    align-items: center;
+    padding: 0 10px;
+    cursor: move;
+}
+
+/* SOL BUTONLAR */
+.browser-buttons {
+    display: flex;
+    gap: 6px;
+}
+
+.btn {
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+}
+
+.red { background: #ff5f56; }
+.yellow { background: #ffbd2e; }
+.green { background: #27c93f; }
+
+/* ADRES BAR */
+.address-bar {
+    margin-left: 12px;
+    font-size: 12px;
+    opacity: 0.7;
+    flex-grow: 1;
+}
+
+/* KAPAT */
+.close-btn {
+    color: #aaa;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+/* İÇERİK */
+.browser-content {
+    padding: 20px;
+}
+
+.role {
+    opacity: 0.7;
+    margin-bottom: 10px;
+}
+.profile-photo {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 2px solid #333;
+    margin-bottom: 14px;
+}
+/* ====== PENCERE İÇİ ====== */
+.window-content {
+    flex: 1;
+    padding: 16px;
+    overflow: auto;
+}
+
+/* ====== KLASÖR GÖRÜNÜMÜ ====== */
+.folder-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(120px, 1fr));
+    gap: 20px;
+}
+
+/* KLASÖR / DOSYA */
+.folder-item {
+    text-align: center;
+    cursor: pointer;
+}
+
+.folder-item img {
+    width: 64px;
+    height: 64px;
+    object-fit: contain;
+    margin-bottom: 6px;
+}
+
+.folder-item span {
+    font-size: 13px;
+    color: #ddd;
+}
+
+/* ====== GÖRSEL TIKLANINCA AÇILAN PENCERE ====== */
+.image-window img {
+    max-width: 100%;
+    max-height: 100%;
+    object-fit: contain;
+}
+
+/* ====== KAYDIRMA ÇUBUĞU ====== */
+.window-content::-webkit-scrollbar {
+    width: 6px;
+}
+
+.window-content::-webkit-scrollbar-thumb {
+    background: #444;
+    border-radius: 3px;
+}
+.browser-content iframe {
+    width: 100%;
+    height: 100%;
+    border: none;
+    display: block;
+}
+.folder-window {
+    resize: both;
+    overflow: auto;
+    min-width: 300px;
+    min-height: 200px;
+    max-width: 90vw;
+    max-height: 90vh;
+}
